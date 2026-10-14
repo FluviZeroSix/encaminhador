@@ -2,5 +2,6 @@
   "linkDoCanal": "https://whatsapp.com/channel/CODIGO_DO_CANAL",
   "nomeDoGrupo": "NOME EXATO DO GRUPO",
   "grupoId": "",
-  "atrasoSegundos": 3
+  "atrasoSegundos": 3,
+  "naoEncaminharAntesDe": "2026-01-01T00:00:00-03:00"
 }

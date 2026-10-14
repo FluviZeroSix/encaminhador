@@ -4,3 +4,6 @@ sessao/
 # tem IDs de grupo - use config.example.json
 config.json
 _*.mjs
+# ultimo post encaminhado (local)
+estado.json
+estado.json.tmp
