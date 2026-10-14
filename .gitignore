@@ -1,0 +1,6 @@
+node_modules/
+# login do WhatsApp - nunca subir
+sessao/
+# tem IDs de grupo - use config.example.json
+config.json
+_*.mjs

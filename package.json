@@ -1,0 +1,20 @@
+{
+  "name": "encaminhador",
+  "version": "1.0.0",
+  "description": "Encaminha posts de um canal do WhatsApp para um grupo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "listar": "node index.js --listar",
+    "ultimo": "node index.js --ultimo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.24",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
